@@ -1,73 +1,11 @@
-<a href="Bugz000.co.uk"><img src="https://i.imgur.com/AR5fwsU.png" title="Bugz000.co.uk" alt="Bugz000.co.uk"></a>
+# ASCII Progress Bar
 
-# AHK progress bar
+`Release/APB.ahk` defines `ProgressBar(Length, Current, Max, Unlock := 0)`, which returns a text progress bar made from vertical bars and spaces followed by a percentage. It clamps the percentage to 0–100 and caps the displayed bar width unless `Unlock` is enabled. The file ends with a small message-box example.
 
-> creates an ascii progress bar.
+## Requirements
 
-
-## Table of Contents
-
-- [Installation](#installation)
-- [Features](#features)
-- [Support](#support)
-- [License](#license)
-
----
-
-## Installation
-
-- Download APB.ahk
-- copy/paste into your script or #include
-
-## Usage
-- ProgressBar(Length, Current, Max, Unlock = 0)
-- Unlock unlocks the length of the line
-- it is optional - default to off (length is capped at 97 - optimised for Win7)
-
-### Clone
-
-- Clone this repo to your local machine using `https://github.com/Bugz000/Ascii-progress-bar.git`
-
-## Features
-- fast respose times
-- neat and discrete code
-- can be used in any text field
-
-## Support
-
-Reach out to me at;
-
-- Website at <a href="bugz000.co.uk" target="_blank">`Bugz000.co.uk`</a>
-- Forum post at <a href="https://www.autohotkey.com/boards/viewtopic.php?f=6&t=69856" target="_blank">`Autohotkey.com`</a>
-- Facebook at <a href="https://www.facebook.com/" target="_blank">`Facebook`</a>
-- IRC at <a href="https://kiwiirc.com/nextclient/irc.freenode.net/#ahk" target="_blank">`#AHK`</a>
----
-
-## About me
-
-father to my son, Hunter, living in the UK, avid hobbyist!
-
-enjoying all aspects of life, photography, archery, motorcycling, aquariums, astronomy, and ofcourse, computers!
-
-I have been coding AHK and been an active member of the AHK irc community for over 10 years.
-
-my main passion being speed, ease of use, efficiency, batch and parallel processing within ahk.
-
-## Donations
-
-i just do this for fun, mainly because i hate charging people money for my work as we all have different financial means, so i always prefer to "charge" people however much it is worth to them, maybe it's $10, maybe it's $0! it doesn't matter! so long as this software isn't put out of your reach simply due to money, like other more greedy developers!
-for this reason, none of my assistance or software costs money, and it never will! it's all free, with no adverts other than a single convenient, unobtrusive "support me" link.
-
-Any money we receive will go straight towards bettering my sons life in any way we can!
-
-[![Support via PayPal](https://cdn.rawgit.com/twolfson/paypal-github-button/1.0.0/dist/button.svg)](https://www.paypal.me/Bugz000/)
-
-
----
+Windows and AutoHotkey v1.
 
 ## License
 
-[![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
-
-- **[MIT license](http://opensource.org/licenses/mit-license.php)**
-- Copyright 2019 © <a href="http://www.Bugz000.co.uk" target="_blank">Bugz000</a>.
+See [LICENSE.md](LICENSE.md). The source also credits its contributors.
